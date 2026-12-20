@@ -1,16 +1,120 @@
 <!DOCTYPE html>
-<html>
-<head>
-    <title>Manz Dust PFAS Interactive Dataset</title>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Manz Dust PFAS — Interactive datasets | Pollitt Lab</title>
+    <meta
+      name="description"
+      content="Licensed, de-identified Manz Dust PFAS interactive visualizations (Power BI), Pollitt Lab, Yale."
+    />
     <style>
-        body { margin: 0; }
-        iframe { width: 100%; height: 100vh; border: none; }
+      :root {
+        --bg: #f8fafc;
+        --card: #ffffff;
+        --text: #0f172a;
+        --muted: #475569;
+        --accent: #00356b;
+        --border: #e2e8f0;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+        background: var(--bg);
+        color: var(--text);
+        line-height: 1.5;
+      }
+      header {
+        background: var(--accent);
+        color: #fff;
+        padding: 1.5rem 1.25rem;
+      }
+      header h1 {
+        margin: 0 0 0.35rem;
+        font-size: 1.35rem;
+        font-weight: 600;
+      }
+      header p {
+        margin: 0;
+        font-size: 0.95rem;
+        opacity: 0.92;
+      }
+      main {
+        max-width: 42rem;
+        margin: 0 auto;
+        padding: 2rem 1.25rem 3rem;
+      }
+      ul {
+        list-style: none;
+        padding: 0;
+        margin: 1.5rem 0 0;
+        display: grid;
+        gap: 1rem;
+      }
+      li a {
+        display: block;
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 8px;
+        padding: 1.1rem 1.25rem;
+        color: var(--accent);
+        font-weight: 600;
+        text-decoration: none;
+        box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+      }
+      li a:hover {
+        border-color: var(--accent);
+      }
+      li span {
+        display: block;
+        margin-top: 0.35rem;
+        font-weight: 400;
+        font-size: 0.9rem;
+        color: var(--muted);
+      }
+      footer {
+        text-align: center;
+        font-size: 0.85rem;
+        color: var(--muted);
+        padding: 0 1rem 2rem;
+      }
+      footer a {
+        color: var(--accent);
+      }
     </style>
-</head>
-<body>
-    <iframe
-        src="https://nam12.safelinks.protection.outlook.com/?url=https%3A%2F%2Fapp.powerbi.com%2Fview%3Fr%3DeyJrIjoiMjVhMTQ0ZDYtNTVjYS00NjU0LWJlYTgtOTkyN2FlYzBhNzE3IiwidCI6ImRkOGNiZWJiLTIxMzktNGRmOC1iNDExLTRlM2U4N2FiZWI1YyIsImMiOjF9&data=05%7C02%7Cjuwel.rana%40yale.edu%7Cdf7a79641e054c276f0f08df5e16bbcc%7Cdd8cbebb21394df8b4114e3e87abeb5c%7C0%7C0%7C639333124998347730%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C80000%7C%7C%7C&sdata=CI2%2FPgtCJ2hm7vAV9YYKl6ipbiL5iLQXMymJbQ9kw4s%3D&reserved=0"
-        allowfullscreen>
-    </iframe>
-</body>
+  </head>
+  <body>
+    <header>
+      <h1>Manz Dust PFAS — interactive datasets</h1>
+      <p>Pollitt Lab · Yale School of Medicine</p>
+    </header>
+    <main>
+      <p>
+        De-identified Power BI explorers for manuscript supplements. Choose a batch below; each page
+        includes an embedded dashboard and a direct Power BI link if the embed does not load.
+      </p>
+      <ul>
+        <li>
+          <a href="batch1.html">
+            Batch 1 visualizer
+            <span>Manz_Dust_B1_Visualizer_v4_10_Licensed_Deidentified</span>
+          </a>
+        </li>
+        <li>
+          <a href="batch23.html">
+            Batches 2 &amp; 3 visualizer
+            <span>Manz_Dust_B23_Visualizer_v4_10_Licensed_deidentified</span>
+          </a>
+        </li>
+      </ul>
+    </main>
+    <footer>
+      <a href="https://medicine.yale.edu/lab/pollitt/">Pollitt Lab</a>
+      ·
+      <a href="https://github.com/PollittLab/Manz-Dust-PFAS">Source</a>
+    </footer>
+  </body>
 </html>
