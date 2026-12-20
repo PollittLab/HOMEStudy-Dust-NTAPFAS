@@ -16,4 +16,3 @@ Licensed, de-identified **Manz Dust** interactive visualizations (Power BI) for 
 - `batch1/index.html` — Batch 1 embed
 - `batch23/index.html` — Batches 2 and 3 embed
 
-Power BI reports must remain published (“Publish to web”) for embeds to work.
