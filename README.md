@@ -6,9 +6,9 @@ Licensed, de-identified **HOME STUDY Dust PFAS data** interactive visualizations
 
 | Dataset | URL |
 | --- | --- |
-| Index (both) | https://pollittlab.github.io/Manz-Dust-PFAS/ |
-| Batch 1 | https://pollittlab.github.io/Manz-Dust-PFAS/batch1/ |
-| Batches 2 & 3 | https://pollittlab.github.io/Manz-Dust-PFAS/batch23/ |
+| Index (both) | https://pollittlab.github.io/HOMEStudy-Dust-NTAPFAS/ |
+| Batch 1 | https://pollittlab.github.io/HOMEStudy-Dust-NTAPFAS/batch1/ |
+| Batches 2 & 3 | https://pollittlab.github.io/HOMEStudy-Dust-NTAPFAS/batch23/ |
 
 ## Files
 
