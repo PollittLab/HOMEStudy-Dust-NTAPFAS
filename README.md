@@ -1,4 +1,4 @@
-# HOME Study-Dust-NTA PFAS GC and LC Data
+# HOME Study-Dust-NTA PFAS Data
 
 Licensed, de-identified **HOME STUDY Dust PFAS data** interactive visualizations (Power BI) for manuscript supplements, hosted by [Pollitt Lab](https://medicine.yale.edu/lab/pollitt/).
 
