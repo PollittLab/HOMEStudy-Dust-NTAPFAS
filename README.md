@@ -1,6 +1,6 @@
-# Manz-Dust-PFAS
+# HOME Study-Dust-NTA PFAS GC and LC Data
 
-Licensed, de-identified **Manz Dust** interactive visualizations (Power BI) for manuscript supplements, hosted by [Pollitt Lab](https://medicine.yale.edu/lab/pollitt/).
+Licensed, de-identified **HOME STUDY Dust PFAS data** interactive visualizations (Power BI) for manuscript supplements, hosted by [Pollitt Lab](https://medicine.yale.edu/lab/pollitt/).
 
 ## Live links
 
